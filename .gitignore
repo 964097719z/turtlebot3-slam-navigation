@@ -1,0 +1,8 @@
+build/
+install/
+log/
+.env
+*.img
+*.bag
+*.db3
+*.mcap
